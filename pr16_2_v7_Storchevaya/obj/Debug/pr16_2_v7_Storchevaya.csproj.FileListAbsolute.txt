@@ -1,0 +1,14 @@
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\bin\Debug\pr16_2_v7_Storchevaya.exe.config
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\bin\Debug\pr16_2_v7_Storchevaya.exe
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\bin\Debug\pr16_2_v7_Storchevaya.pdb
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\pr16_2_v7_Storchevaya.csproj.AssemblyReference.cache
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\MainWindow.baml
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\MainWindow.g.cs
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\App.g.cs
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\pr16_2_v7_Storchevaya_MarkupCompile.cache
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\pr16_2_v7_Storchevaya.g.resources
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\pr16_2_v7_Storchevaya.Properties.Resources.resources
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\pr16_2_v7_Storchevaya.csproj.GenerateResource.cache
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\pr16_2_v7_Storchevaya.csproj.CoreCompileInputs.cache
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\pr16_2_v7_Storchevaya.exe
+C:\Users\Настюша\Desktop\Мирошниченко Г.В\pr16_2_v7_Storchevaya\obj\Debug\pr16_2_v7_Storchevaya.pdb
